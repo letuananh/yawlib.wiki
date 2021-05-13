@@ -1,6 +1,19 @@
 Welcome to the yawlib wiki!
 
-# Quick start
+## Installation
+
+`yawlib` is available on [PyPI]() and can be installed with pip
+
+```bash
+pip install yawlib
+```
+
+Pre-built Yawlib databases are available for download from these mirrors:
+
+- Official Github releases: https://github.com/letuananh/yawlib/releases/
+- Open Science Framework mirror: https://osf.io/ehsfv/
+
+## Quick start
 
 * Using [[command-line interface|wntk]]
 * Using Python code
